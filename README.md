@@ -43,7 +43,7 @@ _Auto-updated daily · **25 merged PRs** across **10 open-source projects**_
 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.6k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
 | [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.3k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
 | [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 83 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.0k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.1k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
