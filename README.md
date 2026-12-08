@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://josemtoledo.com"><img src="https://img.shields.io/badge/Portfolio-josemtoledo.com-111827?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://enigmatracer.com"><img src="https://img.shields.io/badge/Blog-Cybersecurity%20%26%20Cafecito-2563EB?style=flat-square" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/josemtoledo"><img src="https://img.shields.io/badge/LinkedIn-josemtoledo-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://josemtoledo.com"><img src="./assets/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://enigmatracer.com"><img src="./assets/blog.svg" alt="Blog" /></a>
+  <a href="https://www.linkedin.com/in/josemtoledo"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
 </p>
 
 ---
