@@ -1,18 +1,75 @@
-<!-- - 👋 Hi, I’m @jtoledo3970
-- 👀 I’m interested in python and powershell projects.
-- 💞️ I’m looking to collaborate on cyber security projects. -->
-<!-- - 📫 How to reach me ... -->
-<!-- - 🌱 I’m currently learning ... -->
+<h2 align="center">Hi, I'm José Toledo</h2>
 
-<h3 align="center">A passionate cybersecurity professional from California</h3>
+<p align="center">
+  Cybersecurity &amp; AI Security Advisor · Open-Source Security Contributor · California
+</p>
 
-## Technologies
-### Languages
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![PowerShell](https://img.shields.io/badge/-Powershell-black?style=flat-square&logo=Powershell)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
+<p align="center">
+  <a href="https://josemtoledo.com"><img src="https://img.shields.io/badge/Portfolio-josemtoledo.com-111827?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://enigmatracer.com"><img src="https://img.shields.io/badge/Blog-Cybersecurity%20%26%20Cafecito-2563EB?style=flat-square" alt="Blog" /></a>
+  <a href="https://www.linkedin.com/in/josemtoledo"><img src="https://img.shields.io/badge/LinkedIn-josemtoledo-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+</p>
 
-<!---
-jtoledo3970/jtoledo3970 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+### About Me
+
+I work at the intersection of **cybersecurity, AI security, and enterprise risk**, helping organizations secure cloud, IT/OT, and autonomous AI systems. Outside of advisory work, I contribute bug fixes and security improvements to open-source security, supply-chain, and mesh-networking projects, and write at [Cybersecurity and Cafecito](https://enigmatracer.com).
+
+### Languages & Technologies
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+
+---
+
+### Open Source Contributions
+
+<!-- OSS-CONTRIBUTIONS:START -->
+_Auto-updated daily · **25 merged PRs** across **10 open-source projects**_
+
+| Project | Language | Stars | Merged PRs | Latest |
+| :--- | :--- | ---: | :---: | :--- |
+| [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
+| [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
+| [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [2](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/54) |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 33.6k | [4](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/8452) |
+| [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.7k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
+| [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
+| [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.6k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
+| [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.3k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
+| [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 83 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.0k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
+
+<details>
+<summary>Recent merged pull requests (latest 10)</summary>
+
+- `Velocidex/velociraptor` — [Align notebook VQL function permissions with NOTEBOOK_EDITOR](https://github.com/Velocidex/velociraptor/pull/5177) (2026-12-07)
+- `pmd/pmd` — [\[java\] Fix #4469: DoNotTerminateVM: handle lambdas, anonymous classes, and method references consistently](https://github.com/pmd/pmd/pull/7406) (2026-12-05)
+- `quartz-community/explorer` — [fix(explorer): open folder holding current page with permalink](https://github.com/quartz-community/explorer/pull/54) (2026-12-05)
+- `quartz-community/explorer` — [fix(explorer): prevent mobile drawer flash on load](https://github.com/quartz-community/explorer/pull/53) (2026-12-05)
+- `projectdiscovery/nuclei` — [fix(headless): handle missing attribute in extract action](https://github.com/projectdiscovery/nuclei/pull/8452) (2026-12-03)
+- `projectdiscovery/nuclei` — [fix(loader): avoid repeating missing .nuclei-ignore warning](https://github.com/projectdiscovery/nuclei/pull/8450) (2026-12-03)
+- `projectdiscovery/nuclei` — [fix(dns): join DNS section records with newlines](https://github.com/projectdiscovery/nuclei/pull/8451) (2026-12-03)
+- `Velocidex/velociraptor` — [Decrypt multiple collector zip containers on a shared scope](https://github.com/Velocidex/velociraptor/pull/5178) (2026-12-02)
+- `Velocidex/velociraptor` — [Handle missing result sets cleanly in GetHuntTable, hunt index, and flow downloads](https://github.com/Velocidex/velociraptor/pull/5182) (2026-12-02)
+- `projectdiscovery/nuclei` — [fix(ldap): validate binary SID buffer bounds in DecodeSID](https://github.com/projectdiscovery/nuclei/pull/8399) (2026-12-02)
+
+</details>
+<!-- OSS-CONTRIBUTIONS:END -->
+
+---
+
+### Latest from Cybersecurity & Cafecito
+
+<!-- BLOG-POSTS:START -->
+- [Step-by-Step: Using Agentic AI to Form a Cybersecurity Threat Intelligence Team](https://enigmatracer.com/step-by-step-using-agentic-ai-to-form-a-cybersecurity-threat-intelligence-team) — *Dec 2025*
+- [The Skills Bridge: Translating Operational Experience into Strategic Cyber Value](https://enigmatracer.com/the-skills-bridge-translating-operational-experience-into-strategic-cyber-value) — *Nov 2025*
+- [AV vs. EDR: Exploring the Future of Antivirus Software](https://enigmatracer.com/av-vs-edr-exploring-the-future-of-antivirus-software) — *Nov 2025*
+- [RAG in AI: What Beginners Should Know About Technology and Security Threats](https://enigmatracer.com/rag-in-ai-what-beginners-should-know-about-technology-and-security-threats) — *Aug 2025*
+- [GCP Security Lab: Intro to Web App Penetration Testing with DVWA](https://enigmatracer.com/gcp-security-lab-intro-to-web-app-penetration-testing-with-dvwa) — *Aug 2025*
+<!-- BLOG-POSTS:END -->
