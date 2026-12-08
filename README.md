@@ -30,13 +30,14 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **25 merged PRs** across **10 open-source projects**_
+_Auto-updated daily · **26 merged PRs** across **11 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [2](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/54) |
+| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.1k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 33.6k | [4](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/8452) |
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.7k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
@@ -52,12 +53,12 @@ _Auto-updated daily · **25 merged PRs** across **10 open-source projects**_
 - `pmd/pmd` — [\[java\] Fix #4469: DoNotTerminateVM: handle lambdas, anonymous classes, and method references consistently](https://github.com/pmd/pmd/pull/7406) (2026-12-05)
 - `quartz-community/explorer` — [fix(explorer): open folder holding current page with permalink](https://github.com/quartz-community/explorer/pull/54) (2026-12-05)
 - `quartz-community/explorer` — [fix(explorer): prevent mobile drawer flash on load](https://github.com/quartz-community/explorer/pull/53) (2026-12-05)
+- `wazuh/wazuh` — [Logcollector no longer sends empty command events nor drops the last line of full_command output](https://github.com/wazuh/wazuh/pull/42097) (2026-12-04)
 - `projectdiscovery/nuclei` — [fix(headless): handle missing attribute in extract action](https://github.com/projectdiscovery/nuclei/pull/8452) (2026-12-03)
 - `projectdiscovery/nuclei` — [fix(loader): avoid repeating missing .nuclei-ignore warning](https://github.com/projectdiscovery/nuclei/pull/8450) (2026-12-03)
 - `projectdiscovery/nuclei` — [fix(dns): join DNS section records with newlines](https://github.com/projectdiscovery/nuclei/pull/8451) (2026-12-03)
 - `Velocidex/velociraptor` — [Decrypt multiple collector zip containers on a shared scope](https://github.com/Velocidex/velociraptor/pull/5178) (2026-12-02)
 - `Velocidex/velociraptor` — [Handle missing result sets cleanly in GetHuntTable, hunt index, and flow downloads](https://github.com/Velocidex/velociraptor/pull/5182) (2026-12-02)
-- `projectdiscovery/nuclei` — [fix(ldap): validate binary SID buffer bounds in DecodeSID](https://github.com/projectdiscovery/nuclei/pull/8399) (2026-12-02)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->

@@ -1,6 +1,15 @@
 #!/usr/bin/env python3
 """Update GitHub profile README with merged OSS contributions and latest blog posts.
 
+Automatically captures:
+1. Direct merged PRs authored by USERNAME on external public repos.
+2. Carried-over / cherry-picked commits: when a PR authored by USERNAME is closed
+   unmerged and a maintainer carries the commit into another merged PR in the same
+   repo (detected via PR timeline cross-references / comments and verified against
+   the merged PR's commit authors or Co-authored-by trailers).
+3. Any manually specified PRs in EXTRA_PRS (escape hatch when a maintainer copies a
+   fix onto a release branch without preserving GitHub commit authorship).
+
 Uses only the Python standard library so GitHub Actions requires zero pip installs.
 """
 
@@ -38,6 +47,11 @@ EXCLUDE_REPOS: set[str] = {
     "freecodecamp/guide",
     "mwgg/airports",
 }
+
+# Optional manual escape hatch for contributions that GitHub APIs can't auto-link
+# (e.g. a maintainer copied your patch directly without keeping commit authorship).
+# Format: "owner/repo#123"
+EXTRA_PRS: list[str] = []
 
 OSS_START = "<!-- OSS-CONTRIBUTIONS:START -->"
 OSS_END = "<!-- OSS-CONTRIBUTIONS:END -->"
@@ -119,9 +133,8 @@ def replace_section(content: str, start_marker: str, end_marker: str, body: str)
 # --- GitHub contributions ----------------------------------------------------
 
 
-def fetch_merged_prs(username: str, token: str | None) -> list[dict[str, Any]]:
-    query = f"author:{username} type:pr is:merged -user:{username}"
-    prs: list[dict[str, Any]] = []
+def search_issues(query: str, token: str | None) -> list[dict[str, Any]]:
+    items_all: list[dict[str, Any]] = []
 
     # GitHub Search API caps at 1,000 results (10 pages of 100).
     for page in range(1, 11):
@@ -139,11 +152,11 @@ def fetch_merged_prs(username: str, token: str | None) -> list[dict[str, Any]]:
         items = data.get("items", [])
         if not items:
             break
-        prs.extend(items)
-        if len(items) < 100 or len(prs) >= data.get("total_count", 0):
+        items_all.extend(items)
+        if len(items) < 100 or len(items_all) >= data.get("total_count", 0):
             break
 
-    return prs
+    return items_all
 
 
 def fetch_repo_metadata(repo_full_name: str, token: str | None) -> dict[str, Any]:
@@ -155,11 +168,191 @@ def fetch_repo_metadata(repo_full_name: str, token: str | None) -> dict[str, Any
         return {}
 
 
+def pr_contains_user_commit(
+    repo_name: str,
+    pr_number: int,
+    username: str,
+    token: str | None,
+) -> bool:
+    """Return True if any commit in the PR is authored or co-authored by username."""
+    uname_lower = username.lower()
+    coauthor_re = re.compile(
+        rf"^co-authored-by:.*\b{re.escape(uname_lower)}\b",
+        flags=re.IGNORECASE | re.MULTILINE,
+    )
+    for page in range(1, 4):
+        url = f"https://api.github.com/repos/{repo_name}/pulls/{pr_number}/commits?per_page=100&page={page}"
+        try:
+            commits = github_get_json(url, token)
+        except urllib.error.HTTPError as exc:
+            print(
+                f"Warning: could not fetch commits for {repo_name}#{pr_number}: {exc}",
+                file=sys.stderr,
+            )
+            return False
+        if not commits:
+            break
+        for c in commits:
+            author_login = ((c.get("author") or {}).get("login") or "").lower()
+            if author_login == uname_lower:
+                return True
+            author_email = ((c.get("commit", {}).get("author") or {}).get("email") or "").lower()
+            if author_email.startswith(f"{uname_lower}@") or author_email.endswith(
+                f"+{uname_lower}@users.noreply.github.com"
+            ):
+                return True
+            msg = c.get("commit", {}).get("message") or ""
+            if coauthor_re.search(msg):
+                return True
+        if len(commits) < 100:
+            break
+    return False
+
+
+def fetch_carried_over_prs(
+    username: str,
+    already_seen: set[tuple[str, int]],
+    token: str | None,
+) -> list[dict[str, Any]]:
+    """Find closed-unmerged PRs whose commits were carried into a merged same-repo PR."""
+    closed_unmerged = search_issues(
+        f"author:{username} type:pr is:closed is:unmerged -user:{username}",
+        token,
+    )
+
+    candidates: dict[tuple[str, int], dict[str, Any] | None] = {}
+
+    for item in closed_unmerged:
+        repo_name = item.get("repository_url", "").removeprefix("https://api.github.com/repos/")
+        if not repo_name or repo_name.lower().startswith(f"{username.lower()}/"):
+            continue
+        if repo_name.lower() in EXCLUDE_REPOS:
+            continue
+
+        timeline_url = (
+            f"https://api.github.com/repos/{repo_name}/issues/{item['number']}/timeline?per_page=100"
+        )
+        try:
+            events = github_get_json(timeline_url, token)
+        except urllib.error.HTTPError as exc:
+            print(
+                f"Warning: could not fetch timeline for {repo_name}#{item['number']}: {exc}",
+                file=sys.stderr,
+            )
+            continue
+
+        pr_link_re = re.compile(
+            rf"https://github\.com/{re.escape(repo_name)}/pull/(\d+)",
+            flags=re.IGNORECASE,
+        )
+
+        for ev in events:
+            ev_type = ev.get("event")
+            if ev_type == "cross-referenced":
+                src = (ev.get("source") or {}).get("issue") or {}
+                src_pr = src.get("pull_request") or {}
+                src_repo = src.get("repository_url", "").removeprefix(
+                    "https://api.github.com/repos/"
+                )
+                src_num = src.get("number")
+                if (
+                    src_repo.lower() == repo_name.lower()
+                    and src_num
+                    and src_pr.get("merged_at")
+                    and (repo_name.lower(), int(src_num)) not in already_seen
+                ):
+                    candidates[(repo_name, int(src_num))] = {
+                        "repo": repo_name,
+                        "number": int(src_num),
+                        "title": src["title"],
+                        "url": src["html_url"],
+                        "merged_dt": parse_iso_date(src_pr["merged_at"]),
+                        "direct": False,
+                    }
+            elif ev_type == "commented":
+                body = ev.get("body") or ""
+                for match in pr_link_re.finditer(body):
+                    ref_num = int(match.group(1))
+                    if ref_num == item["number"]:
+                        continue
+                    if (repo_name.lower(), ref_num) in already_seen:
+                        continue
+                    candidates.setdefault((repo_name, ref_num), None)
+
+    verified: list[dict[str, Any]] = []
+    for (repo_name, pr_num), prefilled in candidates.items():
+        record = prefilled
+        if record is None:
+            try:
+                pr_data = github_get_json(
+                    f"https://api.github.com/repos/{repo_name}/pulls/{pr_num}", token
+                )
+            except urllib.error.HTTPError:
+                continue
+            if not pr_data.get("merged_at"):
+                continue
+            record = {
+                "repo": repo_name,
+                "number": pr_num,
+                "title": pr_data["title"],
+                "url": pr_data["html_url"],
+                "merged_dt": parse_iso_date(pr_data["merged_at"]),
+                "direct": False,
+            }
+
+        if pr_contains_user_commit(repo_name, pr_num, username, token):
+            verified.append(record)
+            already_seen.add((repo_name.lower(), pr_num))
+
+    return verified
+
+
+def fetch_extra_prs(
+    already_seen: set[tuple[str, int]],
+    token: str | None,
+) -> list[dict[str, Any]]:
+    results: list[dict[str, Any]] = []
+    for spec in EXTRA_PRS:
+        if "#" not in spec:
+            continue
+        repo_name, num_str = spec.rsplit("#", 1)
+        try:
+            pr_num = int(num_str)
+        except ValueError:
+            continue
+        if (repo_name.lower(), pr_num) in already_seen:
+            continue
+        try:
+            pr_data = github_get_json(
+                f"https://api.github.com/repos/{repo_name}/pulls/{pr_num}", token
+            )
+        except urllib.error.HTTPError as exc:
+            print(f"Warning: could not fetch EXTRA_PRS entry {spec}: {exc}", file=sys.stderr)
+            continue
+        merged_at = pr_data.get("merged_at") or pr_data.get("closed_at") or pr_data.get("updated_at")
+        results.append(
+            {
+                "repo": repo_name,
+                "number": pr_num,
+                "title": pr_data["title"],
+                "url": pr_data["html_url"],
+                "merged_dt": parse_iso_date(merged_at),
+                "direct": False,
+            }
+        )
+        already_seen.add((repo_name.lower(), pr_num))
+    return results
+
+
 def build_oss_section(username: str, token: str | None) -> str:
-    raw_prs = fetch_merged_prs(username, token)
+    raw_prs = search_issues(
+        f"author:{username} type:pr is:merged -user:{username}",
+        token,
+    )
 
     grouped: dict[str, list[dict[str, Any]]] = {}
     filtered_prs: list[dict[str, Any]] = []
+    seen: set[tuple[str, int]] = set()
 
     for item in raw_prs:
         repo_url = item.get("repository_url", "")
@@ -180,9 +373,19 @@ def build_oss_section(username: str, token: str | None) -> str:
             "title": item["title"],
             "url": item["html_url"],
             "merged_dt": parse_iso_date(merged_at),
+            "direct": True,
         }
         grouped.setdefault(repo_name, []).append(pr_record)
         filtered_prs.append(pr_record)
+        seen.add((repo_name.lower(), item["number"]))
+
+    # Also detect carried-over / cherry-picked commits and manual EXTRA_PRS.
+    for extra in fetch_carried_over_prs(username, seen, token) + fetch_extra_prs(seen, token):
+        repo_name = extra["repo"]
+        if repo_name.lower() in EXCLUDE_REPOS:
+            continue
+        grouped.setdefault(repo_name, []).append(extra)
+        filtered_prs.append(extra)
 
     if not grouped:
         return "_No public merged pull requests found yet._"
@@ -191,12 +394,14 @@ def build_oss_section(username: str, token: str | None) -> str:
     for repo_name, pr_list in grouped.items():
         pr_list.sort(key=lambda p: p["merged_dt"], reverse=True)
         meta = fetch_repo_metadata(repo_name, token)
+        direct_count = sum(1 for p in pr_list if p.get("direct", True))
         repo_rows.append(
             {
                 "repo": repo_name,
                 "language": meta.get("language") or "—",
                 "stars": meta.get("stargazers_count"),
                 "count": len(pr_list),
+                "direct_count": direct_count,
                 "latest_pr": pr_list[0],
             }
         )
@@ -226,9 +431,13 @@ def build_oss_section(username: str, token: str | None) -> str:
     for row in repo_rows[:MAX_REPOS_IN_TABLE]:
         repo = row["repo"]
         repo_link = f"[{repo}](https://github.com/{repo})"
-        pr_query = urllib.parse.quote_plus(f"is:pr author:{username} is:merged")
-        prs_link = f"[{row['count']}](https://github.com/{repo}/pulls?q={pr_query})"
         latest = row["latest_pr"]
+        if row["direct_count"] > 0:
+            pr_query = urllib.parse.quote_plus(f"is:pr author:{username} is:merged")
+            prs_link = f"[{row['count']}](https://github.com/{repo}/pulls?q={pr_query})"
+        else:
+            # Carried-over / cherry-picked PR(s) where maintainer opened the release PR.
+            prs_link = f"[{row['count']}]({latest['url']})"
         latest_link = f"[{format_month_year(latest['merged_dt'])}]({latest['url']})"
         lines.append(
             f"| {repo_link} | {row['language']} | {format_stars(row['stars'])} | {prs_link} | {latest_link} |"
