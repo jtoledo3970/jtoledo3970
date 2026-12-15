@@ -30,10 +30,11 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **26 merged PRs** across **11 open-source projects**_
+_Auto-updated daily · **27 merged PRs** across **12 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
+| [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 97 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [2](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/54) |
@@ -49,6 +50,7 @@ _Auto-updated daily · **26 merged PRs** across **11 open-source projects**_
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `sigstore/sigstore-go` — [Use X509Certificate verifier in Rekor v2 requests](https://github.com/sigstore/sigstore-go/pull/727) (2026-12-15)
 - `Velocidex/velociraptor` — [Align notebook VQL function permissions with NOTEBOOK_EDITOR](https://github.com/Velocidex/velociraptor/pull/5177) (2026-12-07)
 - `pmd/pmd` — [\[java\] Fix #4469: DoNotTerminateVM: handle lambdas, anonymous classes, and method references consistently](https://github.com/pmd/pmd/pull/7406) (2026-12-05)
 - `quartz-community/explorer` — [fix(explorer): open folder holding current page with permalink](https://github.com/quartz-community/explorer/pull/54) (2026-12-05)
@@ -58,7 +60,6 @@ _Auto-updated daily · **26 merged PRs** across **11 open-source projects**_
 - `projectdiscovery/nuclei` — [fix(loader): avoid repeating missing .nuclei-ignore warning](https://github.com/projectdiscovery/nuclei/pull/8450) (2026-12-03)
 - `projectdiscovery/nuclei` — [fix(dns): join DNS section records with newlines](https://github.com/projectdiscovery/nuclei/pull/8451) (2026-12-03)
 - `Velocidex/velociraptor` — [Decrypt multiple collector zip containers on a shared scope](https://github.com/Velocidex/velociraptor/pull/5178) (2026-12-02)
-- `Velocidex/velociraptor` — [Handle missing result sets cleanly in GetHuntTable, hunt index, and flow downloads](https://github.com/Velocidex/velociraptor/pull/5182) (2026-12-02)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
