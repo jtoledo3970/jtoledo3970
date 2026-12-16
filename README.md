@@ -30,15 +30,16 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **27 merged PRs** across **12 open-source projects**_
+_Auto-updated daily · **28 merged PRs** across **13 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
+| [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.8k | [1](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3022) |
 | [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 98 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [2](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/54) |
-| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.2k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
+| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.3k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 33.8k | [4](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/8452) |
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.7k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
@@ -50,6 +51,7 @@ _Auto-updated daily · **27 merged PRs** across **12 open-source projects**_
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `gchq/CyberChef` — [Rename JWKToPem class to avoid opName collision with PEMToJWK](https://github.com/gchq/CyberChef/pull/3022) (2026-12-16)
 - `sigstore/sigstore-go` — [Use X509Certificate verifier in Rekor v2 requests](https://github.com/sigstore/sigstore-go/pull/727) (2026-12-15)
 - `Velocidex/velociraptor` — [Align notebook VQL function permissions with NOTEBOOK_EDITOR](https://github.com/Velocidex/velociraptor/pull/5177) (2026-12-07)
 - `pmd/pmd` — [\[java\] Fix #4469: DoNotTerminateVM: handle lambdas, anonymous classes, and method references consistently](https://github.com/pmd/pmd/pull/7406) (2026-12-05)
@@ -59,7 +61,6 @@ _Auto-updated daily · **27 merged PRs** across **12 open-source projects**_
 - `projectdiscovery/nuclei` — [fix(headless): handle missing attribute in extract action](https://github.com/projectdiscovery/nuclei/pull/8452) (2026-12-03)
 - `projectdiscovery/nuclei` — [fix(loader): avoid repeating missing .nuclei-ignore warning](https://github.com/projectdiscovery/nuclei/pull/8450) (2026-12-03)
 - `projectdiscovery/nuclei` — [fix(dns): join DNS section records with newlines](https://github.com/projectdiscovery/nuclei/pull/8451) (2026-12-03)
-- `Velocidex/velociraptor` — [Decrypt multiple collector zip containers on a shared scope](https://github.com/Velocidex/velociraptor/pull/5178) (2026-12-02)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
