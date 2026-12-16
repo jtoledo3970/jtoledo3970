@@ -34,7 +34,7 @@ _Auto-updated daily · **27 merged PRs** across **12 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
-| [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 97 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
+| [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 98 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [2](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/54) |
