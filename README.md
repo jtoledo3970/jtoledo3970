@@ -30,15 +30,15 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **29 merged PRs** across **13 open-source projects**_
+_Auto-updated daily · **30 merged PRs** across **13 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
+| [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [3](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/63) |
 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.8k | [2](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3025) |
 | [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 98 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
-| [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [2](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/54) |
 | [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.3k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 33.9k | [4](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/8452) |
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.8k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
@@ -51,6 +51,7 @@ _Auto-updated daily · **29 merged PRs** across **13 open-source projects**_
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `quartz-community/explorer` — [fix(explorer): abort previous listeners before re-binding on render](https://github.com/quartz-community/explorer/pull/63) (2026-12-19)
 - `gchq/CyberChef` — [Throw TypeError on unknown argument names in Node API](https://github.com/gchq/CyberChef/pull/3025) (2026-12-19)
 - `gchq/CyberChef` — [Rename JWKToPem class to avoid opName collision with PEMToJWK](https://github.com/gchq/CyberChef/pull/3022) (2026-12-16)
 - `sigstore/sigstore-go` — [Use X509Certificate verifier in Rekor v2 requests](https://github.com/sigstore/sigstore-go/pull/727) (2026-12-15)
@@ -60,7 +61,6 @@ _Auto-updated daily · **29 merged PRs** across **13 open-source projects**_
 - `quartz-community/explorer` — [fix(explorer): prevent mobile drawer flash on load](https://github.com/quartz-community/explorer/pull/53) (2026-12-05)
 - `wazuh/wazuh` — [Logcollector no longer sends empty command events nor drops the last line of full_command output](https://github.com/wazuh/wazuh/pull/42097) (2026-12-04)
 - `projectdiscovery/nuclei` — [fix(headless): handle missing attribute in extract action](https://github.com/projectdiscovery/nuclei/pull/8452) (2026-12-03)
-- `projectdiscovery/nuclei` — [fix(loader): avoid repeating missing .nuclei-ignore warning](https://github.com/projectdiscovery/nuclei/pull/8450) (2026-12-03)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
