@@ -30,11 +30,11 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **31 merged PRs** across **14 open-source projects**_
+_Auto-updated daily · **32 merged PRs** across **14 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
-| [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [1](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2941) |
+| [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [2](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2938) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [3](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/63) |
 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.8k | [2](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3025) |
 | [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 98 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
@@ -52,6 +52,7 @@ _Auto-updated daily · **31 merged PRs** across **14 open-source projects**_
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `projectdiscovery/httpx` — [fix(runner): preserve stored response indexes on resume](https://github.com/projectdiscovery/httpx/pull/2938) (2026-12-21)
 - `projectdiscovery/httpx` — [fix(runner): synchronize stats summary callback across /metrics scrapes](https://github.com/projectdiscovery/httpx/pull/2941) (2026-12-21)
 - `quartz-community/explorer` — [fix(explorer): abort previous listeners before re-binding on render](https://github.com/quartz-community/explorer/pull/63) (2026-12-19)
 - `gchq/CyberChef` — [Throw TypeError on unknown argument names in Node API](https://github.com/gchq/CyberChef/pull/3025) (2026-12-19)
@@ -61,7 +62,6 @@ _Auto-updated daily · **31 merged PRs** across **14 open-source projects**_
 - `pmd/pmd` — [\[java\] Fix #4469: DoNotTerminateVM: handle lambdas, anonymous classes, and method references consistently](https://github.com/pmd/pmd/pull/7406) (2026-12-05)
 - `quartz-community/explorer` — [fix(explorer): open folder holding current page with permalink](https://github.com/quartz-community/explorer/pull/54) (2026-12-05)
 - `quartz-community/explorer` — [fix(explorer): prevent mobile drawer flash on load](https://github.com/quartz-community/explorer/pull/53) (2026-12-05)
-- `wazuh/wazuh` — [Logcollector no longer sends empty command events nor drops the last line of full_command output](https://github.com/wazuh/wazuh/pull/42097) (2026-12-04)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
