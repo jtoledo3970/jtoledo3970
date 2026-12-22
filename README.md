@@ -30,11 +30,11 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **32 merged PRs** across **14 open-source projects**_
+_Auto-updated daily · **33 merged PRs** across **14 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
-| [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [2](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2938) |
+| [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [3](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2943) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [3](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/63) |
 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.8k | [2](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3025) |
 | [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 98 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
@@ -44,14 +44,15 @@ _Auto-updated daily · **32 merged PRs** across **14 open-source projects**_
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 33.9k | [4](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/8452) |
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.8k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
-| [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.6k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
+| [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.7k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
 | [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.3k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
 | [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 89 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.4k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.5k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `projectdiscovery/httpx` — [fix(runner): preserve merged URL path and query when -path is set](https://github.com/projectdiscovery/httpx/pull/2943) (2026-12-21)
 - `projectdiscovery/httpx` — [fix(runner): preserve stored response indexes on resume](https://github.com/projectdiscovery/httpx/pull/2938) (2026-12-21)
 - `projectdiscovery/httpx` — [fix(runner): synchronize stats summary callback across /metrics scrapes](https://github.com/projectdiscovery/httpx/pull/2941) (2026-12-21)
 - `quartz-community/explorer` — [fix(explorer): abort previous listeners before re-binding on render](https://github.com/quartz-community/explorer/pull/63) (2026-12-19)
@@ -61,7 +62,6 @@ _Auto-updated daily · **32 merged PRs** across **14 open-source projects**_
 - `Velocidex/velociraptor` — [Align notebook VQL function permissions with NOTEBOOK_EDITOR](https://github.com/Velocidex/velociraptor/pull/5177) (2026-12-07)
 - `pmd/pmd` — [\[java\] Fix #4469: DoNotTerminateVM: handle lambdas, anonymous classes, and method references consistently](https://github.com/pmd/pmd/pull/7406) (2026-12-05)
 - `quartz-community/explorer` — [fix(explorer): open folder holding current page with permalink](https://github.com/quartz-community/explorer/pull/54) (2026-12-05)
-- `quartz-community/explorer` — [fix(explorer): prevent mobile drawer flash on load](https://github.com/quartz-community/explorer/pull/53) (2026-12-05)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
