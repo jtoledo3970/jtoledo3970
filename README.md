@@ -30,10 +30,11 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **35 merged PRs** across **14 open-source projects**_
+_Auto-updated daily · **40 merged PRs** across **15 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
+| [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [5](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1160) |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [5](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2952) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [3](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/63) |
 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.8k | [2](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3025) |
@@ -52,16 +53,16 @@ _Auto-updated daily · **35 merged PRs** across **14 open-source projects**_
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `projectdiscovery/tlsx` — [fix(cli): merge -config before CT logs defaults and health check](https://github.com/projectdiscovery/tlsx/pull/1160) (2026-12-24)
+- `projectdiscovery/tlsx` — [fix(jarm): use resolved target IP and configured SNI for JARM probes](https://github.com/projectdiscovery/tlsx/pull/1161) (2026-12-24)
+- `projectdiscovery/tlsx` — [fix(openssl): default -servername to hostname during cipher enum](https://github.com/projectdiscovery/tlsx/pull/1162) (2026-12-24)
+- `projectdiscovery/tlsx` — [fix(openssl): use hostname when ip is empty with -sa or -iv](https://github.com/projectdiscovery/tlsx/pull/1153) (2026-12-24)
+- `projectdiscovery/tlsx` — [fix(ja3): fix JA3S trailing comma and use wire-order extensions](https://github.com/projectdiscovery/tlsx/pull/1152) (2026-12-24)
 - `projectdiscovery/httpx` — [fix(httpx): route SupportPipeline through configured proxy and dialer](https://github.com/projectdiscovery/httpx/pull/2952) (2026-12-22)
 - `projectdiscovery/httpx` — [fix(runner): strip query auth secrets from final_url](https://github.com/projectdiscovery/httpx/pull/2950) (2026-12-22)
 - `projectdiscovery/httpx` — [fix(runner): preserve merged URL path and query when -path is set](https://github.com/projectdiscovery/httpx/pull/2943) (2026-12-21)
 - `projectdiscovery/httpx` — [fix(runner): preserve stored response indexes on resume](https://github.com/projectdiscovery/httpx/pull/2938) (2026-12-21)
 - `projectdiscovery/httpx` — [fix(runner): synchronize stats summary callback across /metrics scrapes](https://github.com/projectdiscovery/httpx/pull/2941) (2026-12-21)
-- `quartz-community/explorer` — [fix(explorer): abort previous listeners before re-binding on render](https://github.com/quartz-community/explorer/pull/63) (2026-12-19)
-- `gchq/CyberChef` — [Throw TypeError on unknown argument names in Node API](https://github.com/gchq/CyberChef/pull/3025) (2026-12-19)
-- `gchq/CyberChef` — [Rename JWKToPem class to avoid opName collision with PEMToJWK](https://github.com/gchq/CyberChef/pull/3022) (2026-12-16)
-- `sigstore/sigstore-go` — [Use X509Certificate verifier in Rekor v2 requests](https://github.com/sigstore/sigstore-go/pull/727) (2026-12-15)
-- `Velocidex/velociraptor` — [Align notebook VQL function permissions with NOTEBOOK_EDITOR](https://github.com/Velocidex/velociraptor/pull/5177) (2026-12-07)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
