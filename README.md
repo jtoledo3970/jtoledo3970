@@ -46,9 +46,9 @@ _Auto-updated daily · **40 merged PRs** across **15 open-source projects**_
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.8k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.7k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
-| [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.3k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
+| [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.4k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
 | [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 90 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.5k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.6k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
