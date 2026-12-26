@@ -30,39 +30,41 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **40 merged PRs** across **15 open-source projects**_
+_Auto-updated daily · **44 merged PRs** across **16 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
-| [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [5](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1160) |
+| [projectdiscovery/dnsx](https://github.com/projectdiscovery/dnsx) | Go | 3.0k | [1](https://github.com/projectdiscovery/dnsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/dnsx/pull/1164) |
+| [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [8](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1169) |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [5](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2952) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [3](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/63) |
 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.9k | [2](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3025) |
 | [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 100 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.6k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
-| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.4k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
+| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.5k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.0k | [4](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/8452) |
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.8k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.7k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
 | [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.4k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
-| [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 90 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 460.6k | [7](https://github.com/freeCodeCamp/freeCodeCamp/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2019](https://github.com/freeCodeCamp/freeCodeCamp/pull/25520) |
+| [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 91 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
+
+[View all 44 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `projectdiscovery/dnsx` — [fix(runner): apply -auth API key to asnmap client](https://github.com/projectdiscovery/dnsx/pull/1164) (2026-12-26)
+- `projectdiscovery/tlsx` — [fix(starttls): validate SMTP/FTP reply codes and delimiters](https://github.com/projectdiscovery/tlsx/pull/1169) (2026-12-26)
+- `projectdiscovery/tlsx` — [fix(ctlogs): avoid infinite retries on bad leaves and permanent 4xx](https://github.com/projectdiscovery/tlsx/pull/1171) (2026-12-26)
+- `projectdiscovery/tlsx` — [fix(assets): fix ParseCertificates loop and validate root-certs updates](https://github.com/projectdiscovery/tlsx/pull/1167) (2026-12-26)
 - `projectdiscovery/tlsx` — [fix(cli): merge -config before CT logs defaults and health check](https://github.com/projectdiscovery/tlsx/pull/1160) (2026-12-24)
 - `projectdiscovery/tlsx` — [fix(jarm): use resolved target IP and configured SNI for JARM probes](https://github.com/projectdiscovery/tlsx/pull/1161) (2026-12-24)
 - `projectdiscovery/tlsx` — [fix(openssl): default -servername to hostname during cipher enum](https://github.com/projectdiscovery/tlsx/pull/1162) (2026-12-24)
 - `projectdiscovery/tlsx` — [fix(openssl): use hostname when ip is empty with -sa or -iv](https://github.com/projectdiscovery/tlsx/pull/1153) (2026-12-24)
 - `projectdiscovery/tlsx` — [fix(ja3): fix JA3S trailing comma and use wire-order extensions](https://github.com/projectdiscovery/tlsx/pull/1152) (2026-12-24)
 - `projectdiscovery/httpx` — [fix(httpx): route SupportPipeline through configured proxy and dialer](https://github.com/projectdiscovery/httpx/pull/2952) (2026-12-22)
-- `projectdiscovery/httpx` — [fix(runner): strip query auth secrets from final_url](https://github.com/projectdiscovery/httpx/pull/2950) (2026-12-22)
-- `projectdiscovery/httpx` — [fix(runner): preserve merged URL path and query when -path is set](https://github.com/projectdiscovery/httpx/pull/2943) (2026-12-21)
-- `projectdiscovery/httpx` — [fix(runner): preserve stored response indexes on resume](https://github.com/projectdiscovery/httpx/pull/2938) (2026-12-21)
-- `projectdiscovery/httpx` — [fix(runner): synchronize stats summary callback across /metrics scrapes](https://github.com/projectdiscovery/httpx/pull/2941) (2026-12-21)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
