@@ -30,13 +30,13 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **49 merged PRs** across **16 open-source projects**_
+_Auto-updated daily · **51 merged PRs** across **16 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.1k | [7](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/9291) |
+| [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [9](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1181) |
 | [projectdiscovery/dnsx](https://github.com/projectdiscovery/dnsx) | Go | 3.0k | [4](https://github.com/projectdiscovery/dnsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/dnsx/pull/1180) |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.1k | [6](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/9205) |
-| [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [8](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1169) |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [5](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2952) |
 | [quartz-community/explorer](https://github.com/quartz-community/explorer) | TypeScript | 2 | [3](https://github.com/quartz-community/explorer/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/quartz-community/explorer/pull/63) |
 | [gchq/CyberChef](https://github.com/gchq/CyberChef) | JavaScript | 36.9k | [2](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/gchq/CyberChef/pull/3025) |
@@ -50,11 +50,13 @@ _Auto-updated daily · **49 merged PRs** across **16 open-source projects**_
 | [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.4k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
 | [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 92 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
 
-[View all 49 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
+[View all 51 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `projectdiscovery/nuclei` — [fix(file): only run archives.Identify when archive mode is enabled](https://github.com/projectdiscovery/nuclei/pull/9291) (2026-12-28)
+- `projectdiscovery/tlsx` — [fix(openssl): reject ALPN option in openssl scan mode](https://github.com/projectdiscovery/tlsx/pull/1181) (2026-12-28)
 - `projectdiscovery/dnsx` — [fix(runner): count SERVFAIL and REFUSED lookups in droppedDomains](https://github.com/projectdiscovery/dnsx/pull/1180) (2026-12-27)
 - `projectdiscovery/nuclei` — [fix(kerberos): bind goja runtime and realm in NewKerberosClientFromSt…](https://github.com/projectdiscovery/nuclei/pull/9205) (2026-12-27)
 - `projectdiscovery/nuclei` — [fix(http): avoid AWS signer options race and sign x-amz-content-sha256](https://github.com/projectdiscovery/nuclei/pull/9195) (2026-12-27)
@@ -63,8 +65,6 @@ _Auto-updated daily · **49 merged PRs** across **16 open-source projects**_
 - `projectdiscovery/dnsx` — [fix(runner): apply -auth API key to asnmap client](https://github.com/projectdiscovery/dnsx/pull/1164) (2026-12-26)
 - `projectdiscovery/tlsx` — [fix(starttls): validate SMTP/FTP reply codes and delimiters](https://github.com/projectdiscovery/tlsx/pull/1169) (2026-12-26)
 - `projectdiscovery/tlsx` — [fix(ctlogs): avoid infinite retries on bad leaves and permanent 4xx](https://github.com/projectdiscovery/tlsx/pull/1171) (2026-12-26)
-- `projectdiscovery/tlsx` — [fix(assets): fix ParseCertificates loop and validate root-certs updates](https://github.com/projectdiscovery/tlsx/pull/1167) (2026-12-26)
-- `projectdiscovery/tlsx` — [fix(cli): merge -config before CT logs defaults and health check](https://github.com/projectdiscovery/tlsx/pull/1160) (2026-12-24)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
