@@ -30,10 +30,11 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **52 merged PRs** across **16 open-source projects**_
+_Auto-updated daily · **53 merged PRs** across **17 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
+| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Python | 15.5k | [1](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/prowler-cloud/prowler/pull/13705) |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.1k | [8](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/9289) |
 | [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [9](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1181) |
 | [projectdiscovery/dnsx](https://github.com/projectdiscovery/dnsx) | Go | 3.0k | [4](https://github.com/projectdiscovery/dnsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/dnsx/pull/1180) |
@@ -48,13 +49,13 @@ _Auto-updated daily · **52 merged PRs** across **16 open-source projects**_
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.7k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
 | [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.4k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
-| [djeada/Standard-of-Iron](https://github.com/djeada/Standard-of-Iron) | C++ | 92 | [3](https://github.com/djeada/Standard-of-Iron/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/djeada/Standard-of-Iron/pull/1691) |
 
-[View all 52 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
+[View all 53 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `prowler-cloud/prowler` — [fix(alibabacloud): detect ECS all-port security group rules](https://github.com/prowler-cloud/prowler/pull/13705) (2026-12-29)
 - `projectdiscovery/nuclei` — [fix(js): preserve falsy return values in pooled execution](https://github.com/projectdiscovery/nuclei/pull/9289) (2026-12-28)
 - `projectdiscovery/nuclei` — [fix(file): only run archives.Identify when archive mode is enabled](https://github.com/projectdiscovery/nuclei/pull/9291) (2026-12-28)
 - `projectdiscovery/tlsx` — [fix(openssl): reject ALPN option in openssl scan mode](https://github.com/projectdiscovery/tlsx/pull/1181) (2026-12-28)
@@ -64,7 +65,6 @@ _Auto-updated daily · **52 merged PRs** across **16 open-source projects**_
 - `projectdiscovery/dnsx` — [fix(runner): normalize host case and trailing dot during wildcard checks](https://github.com/projectdiscovery/dnsx/pull/1166) (2026-12-26)
 - `projectdiscovery/dnsx` — [fix(runner): keep non-empty -rtf hosts in JSON, raw, and template output](https://github.com/projectdiscovery/dnsx/pull/1168) (2026-12-26)
 - `projectdiscovery/dnsx` — [fix(runner): apply -auth API key to asnmap client](https://github.com/projectdiscovery/dnsx/pull/1164) (2026-12-26)
-- `projectdiscovery/tlsx` — [fix(starttls): validate SMTP/FTP reply codes and delimiters](https://github.com/projectdiscovery/tlsx/pull/1169) (2026-12-26)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
