@@ -35,7 +35,7 @@ _Auto-updated daily · **53 merged PRs** across **17 open-source projects**_
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
 | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Python | 15.5k | [1](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/prowler-cloud/prowler/pull/13705) |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.1k | [8](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/9289) |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.2k | [8](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/9289) |
 | [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [9](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1181) |
 | [projectdiscovery/dnsx](https://github.com/projectdiscovery/dnsx) | Go | 3.0k | [4](https://github.com/projectdiscovery/dnsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/dnsx/pull/1180) |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | Go | 10.8k | [5](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/httpx/pull/2952) |
