@@ -30,11 +30,12 @@ I work at the intersection of **cybersecurity, AI security, and enterprise risk*
 ### Open Source Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-_Auto-updated daily · **53 merged PRs** across **17 open-source projects**_
+_Auto-updated daily · **55 merged PRs** across **18 open-source projects**_
 
 | Project | Language | Stars | Merged PRs | Latest |
 | :--- | :--- | ---: | :---: | :--- |
-| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Python | 15.5k | [1](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/prowler-cloud/prowler/pull/13705) |
+| [Yeraze/meshmonitor](https://github.com/Yeraze/meshmonitor) | TypeScript | 769 | [2](https://github.com/Yeraze/meshmonitor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Jan 2027](https://github.com/Yeraze/meshmonitor/pull/7023) |
+| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Python | 15.6k | [1](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/prowler-cloud/prowler/pull/13705) |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | 34.2k | [8](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/nuclei/pull/9289) |
 | [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) | Go | 1.2k | [9](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/tlsx/pull/1181) |
 | [projectdiscovery/dnsx](https://github.com/projectdiscovery/dnsx) | Go | 3.0k | [4](https://github.com/projectdiscovery/dnsx/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/projectdiscovery/dnsx/pull/1180) |
@@ -44,17 +45,18 @@ _Auto-updated daily · **53 merged PRs** across **17 open-source projects**_
 | [sigstore/sigstore-go](https://github.com/sigstore/sigstore-go) | Go | 99 | [1](https://github.com/sigstore/sigstore-go/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/sigstore/sigstore-go/pull/727) |
 | [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) | Go | 4.7k | [3](https://github.com/Velocidex/velociraptor/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/Velocidex/velociraptor/pull/5177) |
 | [pmd/pmd](https://github.com/pmd/pmd) | Java | 5.6k | [1](https://github.com/pmd/pmd/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Dec 2026](https://github.com/pmd/pmd/pull/7406) |
-| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.5k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
+| [wazuh/wazuh](https://github.com/wazuh/wazuh) | C++ | 18.6k | [1](https://github.com/wazuh/wazuh/pull/42097) | [Dec 2026](https://github.com/wazuh/wazuh/pull/42097) |
 | [meshtastic/firmware](https://github.com/meshtastic/firmware) | C++ | 8.8k | [1](https://github.com/meshtastic/firmware/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/meshtastic/firmware/pull/12521) |
 | [wapiti-scanner/wapiti](https://github.com/wapiti-scanner/wapiti) | Python | 1.9k | [2](https://github.com/wapiti-scanner/wapiti/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/wapiti-scanner/wapiti/pull/859) |
 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | 4.7k | [1](https://github.com/DependencyTrack/dependency-track/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/DependencyTrack/dependency-track/pull/8130) |
-| [onionshare/onionshare](https://github.com/onionshare/onionshare) | Python | 7.4k | [1](https://github.com/onionshare/onionshare/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged) | [Nov 2026](https://github.com/onionshare/onionshare/pull/2167) |
 
-[View all 53 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
+[View all 55 merged PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajtoledo3970+is%3Amerged+-user%3Ajtoledo3970)
 
 <details>
 <summary>Recent merged pull requests (latest 10)</summary>
 
+- `Yeraze/meshmonitor` — [fix(automation): handle text, boolean, and string-op variable comparisons](https://github.com/Yeraze/meshmonitor/pull/7023) (2027-01-01)
+- `Yeraze/meshmonitor` — [fix(automation): preserve case-insensitive regex in Auto-Ack converter](https://github.com/Yeraze/meshmonitor/pull/7022) (2027-01-01)
 - `prowler-cloud/prowler` — [fix(alibabacloud): detect ECS all-port security group rules](https://github.com/prowler-cloud/prowler/pull/13705) (2026-12-29)
 - `projectdiscovery/nuclei` — [fix(js): preserve falsy return values in pooled execution](https://github.com/projectdiscovery/nuclei/pull/9289) (2026-12-28)
 - `projectdiscovery/nuclei` — [fix(file): only run archives.Identify when archive mode is enabled](https://github.com/projectdiscovery/nuclei/pull/9291) (2026-12-28)
@@ -63,8 +65,6 @@ _Auto-updated daily · **53 merged PRs** across **17 open-source projects**_
 - `projectdiscovery/nuclei` — [fix(kerberos): bind goja runtime and realm in NewKerberosClientFromSt…](https://github.com/projectdiscovery/nuclei/pull/9205) (2026-12-27)
 - `projectdiscovery/nuclei` — [fix(http): avoid AWS signer options race and sign x-amz-content-sha256](https://github.com/projectdiscovery/nuclei/pull/9195) (2026-12-27)
 - `projectdiscovery/dnsx` — [fix(runner): normalize host case and trailing dot during wildcard checks](https://github.com/projectdiscovery/dnsx/pull/1166) (2026-12-26)
-- `projectdiscovery/dnsx` — [fix(runner): keep non-empty -rtf hosts in JSON, raw, and template output](https://github.com/projectdiscovery/dnsx/pull/1168) (2026-12-26)
-- `projectdiscovery/dnsx` — [fix(runner): apply -auth API key to asnmap client](https://github.com/projectdiscovery/dnsx/pull/1164) (2026-12-26)
 
 </details>
 <!-- OSS-CONTRIBUTIONS:END -->
